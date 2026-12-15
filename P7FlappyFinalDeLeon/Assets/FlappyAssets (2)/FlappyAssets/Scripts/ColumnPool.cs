@@ -6,7 +6,7 @@ using UnityEngine.UIElements;
 public class ColumnPool : MonoBehaviour
 {
 
-    public int columnPoolSize;
+    public int columnPoolSize = 5;
     public GameObject columnPrefab;
     public float spawnRate = 4f;
     public float columnMin = -1f;
